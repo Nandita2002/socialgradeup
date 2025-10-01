@@ -31,7 +31,7 @@ const DataIcon = () => (
     </svg>
 );
 
-// SVG for Process
+// SVG for Process - This was unused, now we'll use it in the Process section heading
 const ProcessIcon = () => (
     <svg className="w-5 h-5 mr-3 text-indigo-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M8 7V3m8 4V3m-4 8h.01M5 11h2l3 5l3-5h4l2 5H5a2 2 0 01-2-2v-5a2 2 0 012-2h14a2 2 0 012 2v5a2 2 0 01-2 2h-4m-7-2l-3 5-3-5"></path>
@@ -267,7 +267,9 @@ const App: React.FC = () => {
                 {/* --- 3. Process --- */}
                 <section id="process">
                     <div className="flex flex-col items-center text-center mb-16">
-                        <h2 className="text-4xl font-extrabold mb-3">The 4D Optimization Cycle</h2>
+                        <h2 className="text-4xl font-extrabold mb-3 flex items-center justify-center">
+                            <ProcessIcon /> The 4D Optimization Cycle
+                        </h2>
                         <div className="section-line mb-4"></div>
                         <p className="text-lg text-gray-400 max-w-3xl">
                             Our iterative process ensures continuous improvement and measurable results, moving from hypothesis to proven scale.
