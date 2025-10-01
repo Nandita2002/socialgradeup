@@ -1,11 +1,13 @@
 import React, { useState } from 'react';
 
-// --- Icon Definitions ---
-// SVG for Logo (Chart/Performance)
-const LogoIcon = () => (
-    <svg className="w-6 h-6 mr-2 text-indigo-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M16 8v8m-4-5v5m-4-2v2m-2 4h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
-    </svg>
+// --- Logo Component using Image Path ---
+// Now referencing the image saved in the public folder.
+const LogoImage = () => (
+    <img 
+        src="/sglogo.png" 
+        alt="SocialGradeup Logo" 
+        className="w-8 h-8 mr-2" // Slightly larger for better visibility
+    />
 );
 
 // SVG for Menu (Hamburger)
@@ -101,17 +103,6 @@ const App: React.FC = () => {
         { name: "Streamline Tech", color: "text-teal-500" },
     ];
 
-
-    const renderIcon = (id: string) => {
-        switch (id) {
-            case 'insights': return <DataIcon />;
-            case 'process': return <ProcessIcon />;
-            case 'academy': return <AcademyIcon />;
-            case 'contact': return <ContactIcon />;
-            default: return null;
-        }
-    };
-
     // Placeholder Logo Component
     const CustomerLogo = ({ name, color }: { name: string, color: string }) => (
         <div className="flex items-center justify-center h-16 w-full opacity-60 hover:opacity-100 transition duration-300 transform hover:scale-105">
@@ -152,7 +143,7 @@ const App: React.FC = () => {
                 <div className="container mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center h-16">
                     {/* Logo and Brand Name */}
                     <a href="#platform" className="flex items-center text-xl font-extrabold text-white tracking-tight">
-                        <LogoIcon />
+                        <LogoImage />
                         SocialGradeup
                     </a>
 
@@ -438,7 +429,7 @@ const App: React.FC = () => {
             <footer className="bg-gray-900 border-t border-gray-800">
                 <div className="container mx-auto px-4 sm:px-6 lg:px-8 py-8 text-center">
                     <div className="flex items-center justify-center mb-4">
-                        <LogoIcon />
+                        <LogoImage />
                         <span className="text-lg font-extrabold text-white tracking-tight">SocialGradeup</span>
                     </div>
                     <p className="text-sm text-gray-500">
